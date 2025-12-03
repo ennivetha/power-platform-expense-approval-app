@@ -21,6 +21,8 @@ One click imports everything:
 3. Open the app → Play → Submit → Approve in Teams
 
 ## Screenshots
-![Submit](screenshots/scrSubmit.png)
-![Gallery](screenshots/scrHome.png)
-![Teams Approval](screenshots/ApprovalRequest.png)
+[Submit](screenshots/scrSubmit.png)
+
+[Gallery](screenshots/scrHome.png)
+
+[Teams Approval](screenshots/ApprovalRequest.png)
