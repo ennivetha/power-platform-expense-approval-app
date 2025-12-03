@@ -23,6 +23,6 @@ One click imports everything:
 ## Screenshots
 [Submit](screenshots/scrSubmit.png)
 
-[Gallery](screenshots/scrHome.png)
+[List of Requests](screenshots/scrHome.png)
 
 [Teams Approval](screenshots/ApprovalRequest.png)
